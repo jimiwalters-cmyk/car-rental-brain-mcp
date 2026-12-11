@@ -12,7 +12,7 @@
       "description": "Measured true cost of car hire at 180+ airports: second driver, full cover, deposits, debit cards, desk hours, plus a live search link. Read-only remote MCP server, no sign-in.",
       "author": { "name": "Car Rental Brain" },
       "category": "travel",
-      "source": "./",
+      "source": "./plugin",
       "homepage": "https://carrentalbrain.com/ai/"
     }
   ]
